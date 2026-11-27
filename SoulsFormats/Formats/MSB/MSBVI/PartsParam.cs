@@ -2013,6 +2013,7 @@ namespace SoulsFormats
                 /// </summary>
                 public UnkStruct88 UnkStruct88 { get; set; }
 
+				/// <summary>
                 /// Unknown.
                 /// </summary>
                 public UnkStruct98 UnkStruct98 { get; set; }

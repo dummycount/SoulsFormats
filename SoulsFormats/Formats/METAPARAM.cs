@@ -353,6 +353,7 @@ public class METAPARAM : SoulsFile<METAPARAM>
 
         /// <summary>
         /// Identifies the parameter this component belongs to.
+		/// </summary>
         public int ParamId { get; set; }
 
         /// <summary>

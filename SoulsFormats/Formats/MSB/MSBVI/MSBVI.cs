@@ -28,7 +28,7 @@ namespace SoulsFormats
         public EventParam Events { get; set; }
         IMsbParam<IMsbEvent> IMsb.Events => Events;
 
-        // <summary>
+        /// <summary>
         /// Points or areas of space that trigger some sort of behavior.
         /// </summary>
         public PointParam Regions { get; set; }
